@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>atube 개인정보처리방침</title>
+<style>
+  body { font-family: "Malgun Gothic", system-ui, sans-serif; max-width: 760px; margin: 48px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+  h2 { margin-top: 32px; font-size: 1.15em; } a { color: #c00; } .en { color: #555; font-size: .95em; }
+</style>
+</head>
+<body>
+<h1>atube 개인정보처리방침</h1>
+<p>시행일: 2026년 12월 4일</p>
+
+<h2>1. 개요</h2>
+<p>atube(이하 "앱")는 운영자 개인이 사용하는 데스크톱 프로그램으로, 사용자가 Google 계정으로 승인한 YouTube 채널에 영상을 업로드하고 채널 정보를 조회합니다. 앱은 별도의 서버를 운영하지 않으며, 모든 데이터는 사용자의 PC에만 저장됩니다.</p>
+
+<h2>2. 접근하는 Google 사용자 데이터</h2>
+<ul>
+  <li><b>youtube.upload</b>: 사용자가 앱에서 업로드를 실행한 영상을 사용자의 YouTube 채널에 업로드합니다.</li>
+  <li><b>youtube.readonly</b>: 연결된 채널의 이름, 구독자 수, 업로드한 영상 목록과 조회수·좋아요·댓글 수를 앱 화면에 표시합니다.</li>
+</ul>
+
+<h2>3. 데이터의 사용</h2>
+<p>위 데이터는 앱의 업로드 기능과 채널 현황 표시에만 사용합니다. 광고, 판매, 프로파일링, 제3자 제공에 사용하지 않으며, AI 모델 학습에도 사용하지 않습니다.</p>
+
+<h2>4. 데이터의 저장</h2>
+<p>OAuth 인증 토큰은 사용자 PC의 앱 데이터 폴더(%APPDATA%\YouTubeAuto)에만 저장되며, 외부 서버로 전송되지 않습니다. 채널 정보는 화면에 표시할 때만 조회하고 따로 보관하지 않습니다.</p>
+
+<h2>5. 데이터의 공유</h2>
+<p>Google 사용자 데이터는 어떤 제3자와도 공유하지 않습니다. 영상 기획을 위해 Anthropic Claude API에 전송하는 정보는 공개된 YouTube 인기 영상의 제목·태그 등 공개 메타데이터뿐이며, 사용자의 Google 계정 데이터는 포함되지 않습니다.</p>
+
+<h2>6. 권한 철회 및 삭제</h2>
+<p>앱 상단의 [연결 해제] 버튼을 누르면 PC에 저장된 토큰이 삭제됩니다. 또한 <a href="https://myaccount.google.com/permissions">Google 계정 권한 페이지</a>에서 언제든지 앱의 접근 권한을 철회할 수 있습니다.</p>
+
+<h2>7. Google API 서비스 사용자 데이터 정책 준수</h2>
+<p>앱이 Google API로부터 받은 정보의 사용 및 다른 앱으로의 전송은 제한된 사용(Limited Use) 요구사항을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 준수합니다.
+또한 앱은 <a href="https://www.youtube.com/t/terms">YouTube 서비스 약관</a>과 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 따릅니다.</p>
+
+<h2>8. 문의</h2>
+<p>youtubeauto12122323@gmail.com</p>
+
+<hr>
+<p class="en"><b>English summary.</b> atube is a personal desktop app. It uses the YouTube Data API scopes <i>youtube.upload</i> (to upload videos the user chooses to publish) and <i>youtube.readonly</i> (to display the user's channel statistics and uploads). OAuth tokens are stored only on the user's computer and are never sent to any server operated by the developer. Google user data is not sold, shared with third parties, or used for advertising or AI model training. Users can revoke access at any time at https://myaccount.google.com/permissions. atube's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+</body>
+</html>
